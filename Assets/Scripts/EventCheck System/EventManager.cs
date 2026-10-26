@@ -25,7 +25,7 @@ public class EventManager : MonoBehaviour
         if (Instance == this) Instance = null;
     }
 
-    public void Notify(GameEventType type, Action resume)
+    public void Notify(GameEventType type, Action resume = null)
     {
         Action<GameEventType, Action> handlers = EventFired;
         if (handlers == null)

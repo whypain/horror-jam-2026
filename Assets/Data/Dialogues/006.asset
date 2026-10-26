@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
+  m_Name: 006
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  DialogueText: 
+  NodeType: 4
+  Choices:
+  - ChoiceText: Where did you took Emily to? Where is she right now?
+    EventToFire: 2
+  - ChoiceText: So.. who's standing behind you?
+    EventToFire: 2
+  - ChoiceText: Why are you wearing sandals with the uniform?
+    EventToFire: 1
+  Branches:
+  - Conditions:
+    - {fileID: 11400000, guid: b3e13af3fb132ae4285d4c21957400e3, type: 2}
+    Node: {fileID: 11400000, guid: 99ab19975e2fb6048bcd69b5871e5b89, type: 2}
+  - Conditions:
+    - {fileID: 11400000, guid: 05add5957ff0e9842895de0c981d15b5, type: 2}
+    Node: {fileID: 11400000, guid: 99ab19975e2fb6048bcd69b5871e5b89, type: 2}
+  - Conditions:
+    - {fileID: 11400000, guid: e05c0a43a94f60d4086997e82b1c9e9e, type: 2}
+    Node: {fileID: 11400000, guid: 99ab19975e2fb6048bcd69b5871e5b89, type: 2}
+  EventToFire: 0
