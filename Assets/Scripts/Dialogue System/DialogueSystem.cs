@@ -6,13 +6,17 @@ public class DialogueSystem : MonoBehaviour
 {
     public static DialogueSystem Instance { get; private set; }
     public static event Action<DialogueNode> OnDialogueNodeChanged;
+    public static event Action OnDialogueEnded;
 
     [SerializeField] private DialogueNode startNode;
     [SerializeField] private bool debugMode;
 
+    public enum DialogueEmotion { Normal, Angry }
 
     [SerializeField, ReadOnly]
     private DialogueContext context = new DialogueContext();
+
+    public bool IsPlaying { get; private set; }
 
     private void Awake()
     {
@@ -38,6 +42,7 @@ public class DialogueSystem : MonoBehaviour
     {
         if (node == null) return;
 
+        IsPlaying = true;
         context.CurrentNode = node;
         OnDialogueNodeChanged?.Invoke(context.CurrentNode);
     }
@@ -75,6 +80,17 @@ public class DialogueSystem : MonoBehaviour
                 return;
             }
         }
+
+        EndDialogue();
+    }
+
+    //ADDING
+    private void EndDialogue()               
+    {
+        IsPlaying = false;
+        context.CurrentNode = null;
+        context.SelectedChoiceIndex = -1;
+        OnDialogueEnded?.Invoke();
     }
 
     [Button]
@@ -105,8 +121,9 @@ public class DialogueSystem : MonoBehaviour
     }
 
     [Button]
-    private void Next()
+    public void Next()                                                
     {
+        if (context.CurrentNode == null) return;
         if (context.CurrentNode.NodeType == DialogueNodeType.Choice) return;
 
         AdvanceDialogue();
