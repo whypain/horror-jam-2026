@@ -12,12 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 013_choice_03.2.2
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: He cared more about the scholarship letter in his pocket than his
-    own child. I never asked him to throw away his scholarship, just to take responsibility
+  DialogueText: I never asked him to throw away his scholarship, just to take responsibility
     together with me.
   NodeType: 1
   Choices: []
   Branches:
   - Conditions: []
     Node: {fileID: 11400000, guid: 466da2e429c41f04cb4e116783dc133a, type: 2}
-  EventToFire: 4
+  EventToFire: 0

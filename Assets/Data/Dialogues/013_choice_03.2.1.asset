@@ -13,11 +13,10 @@ MonoBehaviour:
   m_Name: 013_choice_03.2.1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   DialogueText: He cared more about the scholarship letter in his pocket than his
-    own child. I never asked him to throw away his scholarship, just to take responsibility
-    together with me.
+    own child.
   NodeType: 1
   Choices: []
   Branches:
   - Conditions: []
-    Node: {fileID: 11400000, guid: 466da2e429c41f04cb4e116783dc133a, type: 2}
+    Node: {fileID: 11400000, guid: d68ea39f5392788419be51e7f6fd4534, type: 2}
   EventToFire: 4

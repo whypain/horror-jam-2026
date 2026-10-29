@@ -22,15 +22,16 @@ public class Adam : MonoBehaviour, IResetable
 
     private void OnEnable()
     {
-        GlobalState.OnWrongChoiceCountChanged += HandleWrongChoiceCountChanged;
+        UpdateAnim(GlobalState.WrongChoiceCount);
+        GlobalState.OnWrongChoiceCountChanged += UpdateAnim;
     }
 
     private void OnDisable()
     {
-        GlobalState.OnWrongChoiceCountChanged -= HandleWrongChoiceCountChanged;
+        GlobalState.OnWrongChoiceCountChanged -= UpdateAnim;
     }
 
-    private void HandleWrongChoiceCountChanged(int count)
+    private void UpdateAnim(int count)
     {
         if (count == 1)
         {

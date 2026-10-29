@@ -8,6 +8,6 @@ public class DialogueBranch
 
     public bool ConditionsMet(DialogueContext context)
     {
-        return Conditions == null || Conditions.Length == 0 || Array.TrueForAll(Conditions, condition => condition.Evaluate(context));
+        return Conditions == null || Conditions.Length == 0 || Array.TrueForAll(Conditions, condition => condition == null || condition.Evaluate(context));
     }
 }

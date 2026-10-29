@@ -18,7 +18,6 @@ MonoBehaviour:
   - ChoiceText: Fine. Then...
     EventToFire: 0
   Branches:
-  - Conditions:
-    - {fileID: 0}
+  - Conditions: []
     Node: {fileID: 11400000, guid: 77069295caedea0429f44b57d4ef3367, type: 2}
   EventToFire: 0

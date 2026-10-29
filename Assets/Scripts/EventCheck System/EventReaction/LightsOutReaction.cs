@@ -1,15 +1,14 @@
 using System;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class LightsOutReaction : EventReaction
 {
-    [SerializeField] private Lamp lamp;
+    [SerializeField] private UnityEvent onLightsOut;
 
     protected override void Execute(Action finished)
     {
-        if (lamp == null) return;
-        
-        lamp.TurnOff();
+        onLightsOut?.Invoke();
 
         finished?.Invoke();
     }

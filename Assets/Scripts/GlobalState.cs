@@ -7,7 +7,7 @@ public static class GlobalState
     public static int WrongChoiceCount { get; private set; } = 0;
     public static int MaxWrongChoices = 2;
     public static bool IsResetting;
-    public static bool LightsOn;
+    public static bool LightsOn = true;
 
     public static bool HasExceededMaxWrongChoices()
     {
@@ -26,5 +26,11 @@ public static class GlobalState
         WrongChoiceCount = 0;
         Debug.Log("Wrong Choice Count Reset");
         OnWrongChoiceCountChanged?.Invoke(WrongChoiceCount);
+    }
+
+    public static void ResetAll()
+    {
+        ResetWrongChoiceCount();
+        LightsOn = true;
     }
 }

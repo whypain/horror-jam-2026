@@ -17,7 +17,6 @@ MonoBehaviour:
   NodeType: 2
   Choices: []
   Branches:
-  - Conditions:
-    - {fileID: 0}
+  - Conditions: []
     Node: {fileID: 11400000, guid: e3432d497f60c6a4daa513d82e4b861c, type: 2}
   EventToFire: 0

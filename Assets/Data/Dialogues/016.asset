@@ -27,8 +27,8 @@ MonoBehaviour:
     Node: {fileID: 11400000, guid: 6363543a9c2124a4cb6474fd32f2a1e6, type: 2}
   - Conditions:
     - {fileID: 11400000, guid: 05add5957ff0e9842895de0c981d15b5, type: 2}
-    Node: {fileID: 0}
+    Node: {fileID: 11400000, guid: 5ab7a700b9c479b4bac3059b398636c3, type: 2}
   - Conditions:
     - {fileID: 11400000, guid: e05c0a43a94f60d4086997e82b1c9e9e, type: 2}
-    Node: {fileID: 0}
+    Node: {fileID: 11400000, guid: 91123b95ef3f5c04ba693b65e1b75f0b, type: 2}
   EventToFire: 0

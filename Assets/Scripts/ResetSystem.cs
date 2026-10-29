@@ -25,6 +25,8 @@ public class ResetSystem : EventReaction
             resetable.Reset();
         }
 
+        GlobalState.ResetAll();
+
         await UniTask.Delay(TimeSpan.FromSeconds(2f));
         await Tween.Alpha(blackFade, 0f, 1f);
         blackFade.gameObject.SetActive(false);
