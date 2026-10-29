@@ -1094,6 +1094,8 @@ MonoBehaviour:
   eventType: 6
   waitForFinish: 1
   blackFade: {fileID: 1410355303}
+  loopAnimator: {fileID: 1174326132}
+  animDuration: 2
 --- !u!1 &499920404
 GameObject:
   m_ObjectHideFlags: 0
@@ -2075,7 +2077,6 @@ Transform:
   m_Children:
   - {fileID: 1015012464}
   - {fileID: 1058857221}
-  - {fileID: 1883973913}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &912207218
@@ -2550,6 +2551,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 499920405}
+  - {fileID: 1883973913}
   m_Father: {fileID: 900861082}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1015012465
@@ -2876,6 +2878,76 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3082551797803538901, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
   m_PrefabInstance: {fileID: 1106089234}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1174326130
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1174326131}
+  - component: {fileID: 1174326132}
+  - component: {fileID: 1174326133}
+  m_Layer: 0
+  m_Name: InterstellarEffect
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1174326131
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174326130}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1174326132
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174326130}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2389690899e941a41863417cff6c75b8, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1174326133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174326130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3caba3d4bc8f70478c0b19d07870b61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LoopAnimation
+  loopMaterial: {fileID: 2100000, guid: 91c15d2b83dea06498875519ef024ba1, type: 2}
+  tilingFactor: 1
+  offset: {x: 0, y: 0}
 --- !u!1 &1256019148
 GameObject:
   m_ObjectHideFlags: 0
@@ -3909,7 +3981,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1859769845}
-  m_Father: {fileID: 900861082}
+  m_Father: {fileID: 1015012464}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1948776289
 GameObject:
@@ -4728,3 +4800,4 @@ SceneRoots:
   - {fileID: 900861082}
   - {fileID: 1256019149}
   - {fileID: 32457067}
+  - {fileID: 1174326131}
