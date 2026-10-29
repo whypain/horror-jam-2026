@@ -1,7 +1,6 @@
 using System;
 using System.Linq;
 using Cysharp.Threading.Tasks;
-using PrimeTween;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -10,12 +9,14 @@ public class ResetSystem : EventReaction
     [SerializeField] private Image blackFade;
     [SerializeField] private Animator loopAnimator;
     [SerializeField] private float animDuration;
+    [SerializeField] private SoundConfig loopSound;
 
     private async UniTask ResetAll()
     {
         Debug.Log($"<color=red>Resetting all resetable objects...</color>");
 
         loopAnimator.SetTrigger("loop");
+        SoundManager.Instance.PlaySoundFromPool(loopSound);
         await UniTask.Delay(TimeSpan.FromSeconds(animDuration));
 
         // blackFade.gameObject.SetActive(true);
