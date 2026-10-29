@@ -6,6 +6,7 @@ public class DialogueSystem : MonoBehaviour
 {
     public static DialogueSystem Instance { get; private set; }
     public static event Action<DialogueNode> OnDialogueNodeChanged;
+    public static event Action<DialogueChoice> OnChoiceSelectedEvent;
     public static event Action OnDialogueEnded;
 
     [SerializeField] private DialogueNode startNode;
@@ -53,6 +54,8 @@ public class DialogueSystem : MonoBehaviour
         if (context.CurrentNode.NodeType != DialogueNodeType.Choice) return;
 
         context.SelectedChoiceIndex = Array.IndexOf(context.CurrentNode.Choices, choice);
+
+        OnChoiceSelectedEvent?.Invoke(choice);
 
         if (EventManager.Instance != null)
         {

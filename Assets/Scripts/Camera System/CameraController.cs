@@ -5,7 +5,9 @@ public class CameraController : MonoBehaviour
 {
     [SerializeField] private Camera cam;
     [SerializeField, Range(0.01f, 0.5f)] private float edgeZone = 0.15f;
-    [SerializeField] private Vector2 maxOffset = new Vector2(0.5f, 0.3f);
+    [SerializeField] private Vector2 leanStrength = new Vector2(0.5f, 0.3f);
+    [SerializeField] private Vector2 maxOffsetPos;
+    [SerializeField] private Vector2 maxOffsetNeg;
     [SerializeField] private float smoothTime = 0.15f;
 
     private Vector3 centerPos;
@@ -41,7 +43,10 @@ public class CameraController : MonoBehaviour
 
     private void CamTilt()
     {
-        Vector3 target = centerPos + new Vector3(leanDir.x * maxOffset.x, leanDir.y * maxOffset.y, 0f);
+        leanDir.x = Mathf.Clamp(leanDir.x * leanStrength.x, maxOffsetNeg.x, maxOffsetPos.x);
+        leanDir.y = Mathf.Clamp(leanDir.y * leanStrength.y, maxOffsetNeg.y, maxOffsetPos.y);
+
+        Vector3 target = centerPos + new Vector3(leanDir.x, leanDir.y, 0f);
         cam.transform.position = Vector3.SmoothDamp(cam.transform.position, target, ref velocity, smoothTime);
     }
 
