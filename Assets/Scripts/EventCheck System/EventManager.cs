@@ -44,6 +44,11 @@ public class EventManager : MonoBehaviour
         handlers(type, Done);
     }
 
+    public void LoopRestart()
+    {
+        Notify(GameEventType.LoopRestart, null);
+    }
+
     [Button]
     private void TestNotifyButton()
     {
