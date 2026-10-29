@@ -25,7 +25,6 @@ public class DialogueUI : MonoBehaviour
 
     private void OnClicked()
     {
-        Debug.Log("Click");
         OnDialogueClicked?.Invoke();
     }
 

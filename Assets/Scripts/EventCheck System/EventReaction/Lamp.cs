@@ -8,6 +8,13 @@ public class Lamp : MonoBehaviour
     [SerializeField] private Sprite lightsOnSprite;
     [SerializeField] private Sprite lightsOutSprite;
 
+    [SerializeField] private SoundConfig lightsOnSound;
+    [SerializeField] private SoundConfig lightsOutSound;
+    [SerializeField] private SoundConfig lightHumSound;
+    [SerializeField] private SoundConfig emilyAmbient;
+    [SerializeField] private SoundConfig emilyAppearFirstSound;
+    [SerializeField] private SoundConfig emilyAppear;
+
     [SerializeField] private UnityEvent onLightsOut;
     [SerializeField] private UnityEvent onLightsOn;
 
@@ -19,6 +26,9 @@ public class Lamp : MonoBehaviour
         lamp.sprite = lightsOnSprite;
         GlobalState.LightsOn = true;
         onLightsOn?.Invoke();
+
+        SoundManager.Instance.PlaySoundFromPool(lightsOnSound);
+        SoundManager.Instance.PlayAmbient(lightHumSound);
     }
 
     public void TurnOff()
@@ -29,6 +39,10 @@ public class Lamp : MonoBehaviour
         lamp.sprite = lightsOutSprite;
         GlobalState.LightsOn = false;
         onLightsOut?.Invoke();
+
+        SoundManager.Instance.PlaySoundFromPool(lightsOutSound);
+        SoundManager.Instance.PlaySoundFromPool(emilyAppear);
+        SoundManager.Instance.PlayAmbient(emilyAmbient);
     }
 
     public void Blink()
@@ -37,6 +51,11 @@ public class Lamp : MonoBehaviour
 
         anim.ResetTrigger("stopBlinking");
         anim.SetTrigger("blink");
+    }
+
+    public void EmilyAppearFirstTime()
+    {
+        SoundManager.Instance.PlaySoundFromPool(emilyAppearFirstSound);
     }
 
     public void StopBlinking()

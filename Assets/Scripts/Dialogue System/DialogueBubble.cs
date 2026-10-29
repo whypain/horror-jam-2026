@@ -86,7 +86,6 @@ public class DialogueBubble : MonoBehaviour
 
     private void FinishTyping()
     {
-        Debug.Log("Finish Typing");
         isTyping = false;
         dialogueText.maxVisibleCharacters = int.MaxValue;
         typingRoutine = null;

@@ -8,6 +8,7 @@ public class DialogueChoiceUI : MonoBehaviour
     [SerializeField] private Button choiceButton;
     [SerializeField] private int index;
     [SerializeField] private TMP_Text choiceText;
+    [SerializeField] private SoundConfig clickSound;
 
     private DialogueChoice choice;
 
@@ -53,8 +54,8 @@ public class DialogueChoiceUI : MonoBehaviour
 
     private void OnChoiceClicked()
     {
-        Debug.Log($"Click: {choice.ChoiceText}");
         DialogueSystem.Instance.OnChoiceSelected(choice);
+        SoundManager.Instance.PlaySoundFromPool(clickSound);
         // choice = null;
     }
 }

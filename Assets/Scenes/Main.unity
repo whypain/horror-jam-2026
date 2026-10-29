@@ -510,6 +510,12 @@ MonoBehaviour:
   anim: {fileID: 272975453}
   lightsOnSprite: {fileID: 21300000, guid: 8610d3f2c344f5241a832123474607df, type: 3}
   lightsOutSprite: {fileID: 21300000, guid: 0be8e3f70e66efb4d990138a8ad44f58, type: 3}
+  lightsOnSound: {fileID: 11400000, guid: cf857c65f4e78d54fbe190e30adb637b, type: 2}
+  lightsOutSound: {fileID: 11400000, guid: 9c969c3f984b5f747b719119de1dc826, type: 2}
+  lightHumSound: {fileID: 11400000, guid: 9710cbd732bcec14a821a3cdd22d03de, type: 2}
+  emilyAmbient: {fileID: 11400000, guid: 29e2f3fe32cb20e44a153024cfefb975, type: 2}
+  emilyAppearFirstSound: {fileID: 11400000, guid: 8723c4ef965cf274ebc94602252c8adb, type: 2}
+  emilyAppear: {fileID: 11400000, guid: 756ebe20526e04a44a1b7df85c4a2e03, type: 2}
   onLightsOut:
     m_PersistentCalls:
       m_Calls:
@@ -3692,10 +3698,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 32457067}
     m_Modifications:
+    - target: {fileID: 2230775710069492139, guid: bd6282ded7ef7e945b7793898434d2f3, type: 3}
+      propertyPath: Loop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2230775710069492139, guid: bd6282ded7ef7e945b7793898434d2f3, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 32245f7b618914d46b722275144ecce5, type: 3}
+    - target: {fileID: 2230775710069492139, guid: bd6282ded7ef7e945b7793898434d2f3, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4157080738491269166, guid: bd6282ded7ef7e945b7793898434d2f3, type: 3}
+      propertyPath: minDelayBetweenSounds
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7728087201573765161, guid: bd6282ded7ef7e945b7793898434d2f3, type: 3}
       propertyPath: m_Name
       value: SoundSystem
       objectReference: {fileID: 0}
+    - target: {fileID: 7960052579875633578, guid: bd6282ded7ef7e945b7793898434d2f3, type: 3}
+      propertyPath: Loop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7960052579875633578, guid: bd6282ded7ef7e945b7793898434d2f3, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: b7783c4af43fdca4aaa54546a5461625, type: 3}
     - target: {fileID: 8320091438556690572, guid: bd6282ded7ef7e945b7793898434d2f3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -4202,6 +4232,7 @@ MonoBehaviour:
   choiceButton: {fileID: 1106089237}
   index: 2
   choiceText: {fileID: 1106089236}
+  clickSound: {fileID: 11400000, guid: d94751d22957bfb4d9321ba366d5dde9, type: 2}
 --- !u!114 &1949145137
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4218,6 +4249,7 @@ MonoBehaviour:
   choiceButton: {fileID: 2139194425}
   index: 1
   choiceText: {fileID: 2139194424}
+  clickSound: {fileID: 11400000, guid: d94751d22957bfb4d9321ba366d5dde9, type: 2}
 --- !u!114 &1949145138
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4234,6 +4266,7 @@ MonoBehaviour:
   choiceButton: {fileID: 1440955358}
   index: 0
   choiceText: {fileID: 1711789017}
+  clickSound: {fileID: 11400000, guid: d94751d22957bfb4d9321ba366d5dde9, type: 2}
 --- !u!1 &1951855901
 GameObject:
   m_ObjectHideFlags: 0

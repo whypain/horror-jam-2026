@@ -19,4 +19,4 @@ MonoBehaviour:
   Branches:
   - Conditions: []
     Node: {fileID: 11400000, guid: f8543ce4d42dda04c8152e78a5c3968e, type: 2}
-  EventToFire: 4
+  EventToFire: 0

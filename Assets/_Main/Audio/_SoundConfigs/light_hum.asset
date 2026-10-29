@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: light_hum
   m_EditorClassIdentifier: Assembly-CSharp::SoundConfig
   clip: {fileID: 8300000, guid: b7783c4af43fdca4aaa54546a5461625, type: 3}
-  mixerGroup: {fileID: 204904033764839516, guid: 948cf8c2f6fab4444b4bd9ab5c87ad71, type: 2}
+  mixerGroup: {fileID: -6707486293141129346, guid: 948cf8c2f6fab4444b4bd9ab5c87ad71, type: 2}
   volume: 0.5
   randomPitchRange: {x: 1, y: 1}

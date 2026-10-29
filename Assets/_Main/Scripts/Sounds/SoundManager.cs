@@ -13,6 +13,7 @@ public class SoundManager : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private AudioSource bgmSource;
+    [SerializeField] private AudioSource ambientSource;
 
     [Header("Sound Config")]
     [SerializeField] private float minDelayBetweenSounds = 0.1f;
@@ -122,25 +123,46 @@ public class SoundManager : MonoBehaviour
 
     public void PlayMusic(SoundConfig sc)
     {
-        bgmSource.clip = sc.clip;
-        bgmSource.volume = 0f;
-        bgmSource.loop = true;
-        bgmSource.Play();
-        FadeVolume(0f, sc.volume);
+        PlayFromSource(bgmSource, sc);
+    }
+
+    public void PlayAmbient(SoundConfig sc)
+    {
+        PlayFromSource(ambientSource, sc);
     }
 
     public void StopMusic(Action onComplete = null)
     {
-        FadeVolume(bgmSource.volume, 0f, () =>
+        StopSource(bgmSource, onComplete);
+    }
+
+    public void StopAmbient(Action onComplete = null)
+    {
+        StopSource(ambientSource, onComplete);
+    }
+
+    private void PlayFromSource(AudioSource source, SoundConfig sc)
+    {
+        source.clip = sc.clip;
+        source.volume = sc.volume;
+        source.loop = true;
+        source.Play();
+        FadeVolume(source, 0f, sc.volume);
+    }
+
+    private void StopSource(AudioSource source, Action onComplete = null)
+    {
+        FadeVolume(source, source.volume, 0f, () =>
         {
-            bgmSource.Stop();
+            source.Stop();
+            source.clip = null;
             onComplete?.Invoke();
         });
     }
 
-    public void FadeVolume(float from, float to, Action onComplete = null)
+    public void FadeVolume(AudioSource source, float from, float to, Action onComplete = null)
     {
-        Tween.Custom(from, to, fadeDuration, onValueChange: (value) => bgmSource.volume = value, ease: Ease.Linear, useUnscaledTime: true).OnComplete(onComplete);
+        Tween.Custom(from, to, fadeDuration, onValueChange: (value) => source.volume = value, ease: Ease.Linear, useUnscaledTime: true).OnComplete(onComplete);
     }
 
     // Test
