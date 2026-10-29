@@ -264,9 +264,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 263126201}
-  - component: {fileID: 263126202}
   - component: {fileID: 263126204}
   - component: {fileID: 263126203}
+  - component: {fileID: 263126202}
   m_Layer: 0
   m_Name: LightsReaction
   m_TagString: Untagged
@@ -298,12 +298,41 @@ MonoBehaviour:
   m_GameObject: {fileID: 263126200}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a66b1876f2258e40898868a1ab7b3c6, type: 3}
+  m_Script: {fileID: 11500000, guid: 65a8bac401a19454b9db567d2a5e1982, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LightsOutReaction
+  m_EditorClassIdentifier: Assembly-CSharp::InvokeEventReaction
+  eventType: 3
+  waitForFinish: 0
+  event:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 272975452}
+        m_TargetAssemblyTypeName: Lamp, Assembly-CSharp
+        m_MethodName: Blink
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &263126203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263126200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65a8bac401a19454b9db567d2a5e1982, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InvokeEventReaction
   eventType: 4
   waitForFinish: 0
-  onLightsOut:
+  event:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 272975452}
@@ -330,35 +359,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &263126203
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 263126200}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a66b1876f2258e40898868a1ab7b3c6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LightsOutReaction
-  eventType: 3
-  waitForFinish: 0
-  onLightsOut:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 272975452}
-        m_TargetAssemblyTypeName: Lamp, Assembly-CSharp
-        m_MethodName: Blink
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &263126204
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -368,12 +368,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 263126200}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a66b1876f2258e40898868a1ab7b3c6, type: 3}
+  m_Script: {fileID: 11500000, guid: 65a8bac401a19454b9db567d2a5e1982, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LightsOutReaction
+  m_EditorClassIdentifier: Assembly-CSharp::InvokeEventReaction
   eventType: 5
   waitForFinish: 0
-  onLightsOut:
+  event:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 272975452}
@@ -2719,6 +2719,55 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+--- !u!1 &1505563600
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1505563601}
+  - component: {fileID: 1505563602}
+  m_Layer: 0
+  m_Name: EndReaction
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1505563601
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1505563600}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2067499625}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1505563602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1505563600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65a8bac401a19454b9db567d2a5e1982, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InvokeEventReaction
+  eventType: 7
+  waitForFinish: 0
+  event:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &1711789017 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5380463592385368590, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
@@ -3613,6 +3662,7 @@ Transform:
   - {fileID: 1835851985}
   - {fileID: 420493340}
   - {fileID: 263126201}
+  - {fileID: 1505563601}
   m_Father: {fileID: 1857096258}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2139194422

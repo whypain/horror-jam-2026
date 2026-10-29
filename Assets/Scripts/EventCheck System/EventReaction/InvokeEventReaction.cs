@@ -2,13 +2,13 @@ using System;
 using UnityEngine;
 using UnityEngine.Events;
 
-public class LightsOutReaction : EventReaction
+public class InvokeEventReaction : EventReaction
 {
-    [SerializeField] private UnityEvent onLightsOut;
+    [SerializeField] private UnityEvent @event;
 
     protected override void Execute(Action finished)
     {
-        onLightsOut?.Invoke();
+        @event?.Invoke();
 
         finished?.Invoke();
     }
