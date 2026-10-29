@@ -8,8 +8,10 @@ public class DialogueBubble : MonoBehaviour
     [SerializeField] private TMP_Text dialogueText;
     [SerializeField] private DialogueNodeType nodeType;
     [SerializeField] private float charsPerSecond = 40f;
+    [SerializeField] private float delayBeforeSkip = 0.2f;
 
     private bool isTyping;
+    private float canSkipTime;
     private Coroutine typingRoutine;
 
     private void Awake()
@@ -45,6 +47,8 @@ public class DialogueBubble : MonoBehaviour
     {
         bubbleRoot.SetActive(true);
         Debug.Log("Show " + gameObject.name);
+
+        canSkipTime = Time.unscaledTime + delayBeforeSkip;
 
         if (typingRoutine != null) StopCoroutine(typingRoutine);
         typingRoutine = StartCoroutine(TypeLine(dialogueText.text));
@@ -97,11 +101,11 @@ public class DialogueBubble : MonoBehaviour
     {
         if (bubbleRoot.activeSelf == false) return;
 
-        if (isTyping)
+        if (isTyping && Time.unscaledTime >= canSkipTime)
         {
             FinishTyping();
         }
-        else
+        else if (!isTyping)
         {
             DialogueSystem.Instance.Next();
         }
