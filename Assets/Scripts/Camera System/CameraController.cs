@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class CameraController : MonoBehaviour
 {
     [SerializeField] private Camera cam;
-    [SerializeField, Range(0.01f, 0.15f)] private float edgeZone = 0.15f;
+    [SerializeField, Range(0.01f, 0.5f)] private float edgeZone = 0.15f;
     [SerializeField] private Vector2 maxOffset = new Vector2(0.5f, 0.3f);
     [SerializeField] private float smoothTime = 0.15f;
 
