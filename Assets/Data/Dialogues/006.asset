@@ -15,11 +15,11 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: Where did you took Emily to? Where is she right now?
+  - ChoiceText: Where did you take Emily to? Where is she right now?
     EventToFire: 2
-  - ChoiceText: So.. who's standing behind you?
+  - ChoiceText: So, who exactly is standing behind you?
     EventToFire: 2
-  - ChoiceText: Why are you wearing sandals with the uniform?
+  - ChoiceText: Why are you wearing flip-flops with your university uniform?
     EventToFire: 1
   Branches:
   - Conditions:
@@ -30,5 +30,5 @@ MonoBehaviour:
     Node: {fileID: 11400000, guid: 99ab19975e2fb6048bcd69b5871e5b89, type: 2}
   - Conditions:
     - {fileID: 11400000, guid: e05c0a43a94f60d4086997e82b1c9e9e, type: 2}
-    Node: {fileID: 11400000, guid: 99ab19975e2fb6048bcd69b5871e5b89, type: 2}
+    Node: {fileID: 11400000, guid: 5dd357c9fd274154b9c476b2d0c51ab7, type: 2}
   EventToFire: 0

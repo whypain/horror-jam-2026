@@ -15,7 +15,8 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: So you're telling me you have nothing to do with how Emily went missing?
+  - ChoiceText: So, you're saying you had nothing to do with Emily's disappearance,
+      right?
     EventToFire: 0
   Branches:
   - Conditions:

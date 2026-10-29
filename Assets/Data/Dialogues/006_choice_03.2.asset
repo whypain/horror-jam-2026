@@ -15,7 +15,7 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: But did you even go out recently?
+  - ChoiceText: Dirty, yet you didn't go anywhere.
     EventToFire: 0
   Branches:
   - Conditions:

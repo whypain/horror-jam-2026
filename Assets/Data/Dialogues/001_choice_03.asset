@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 001_choice_03
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: Look, I told the officers we parted ways and headed home back around
-    evening! I don't know anything else, okay?!
+  DialogueText: I already told the police. Emily and I parted ways early in the evening.
+    I went back to my dorm. I don't know anything.
   NodeType: 2
   Choices: []
   Branches:

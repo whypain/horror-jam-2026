@@ -26,6 +26,5 @@ public class DialogueNode : ScriptableObject
     public DialogueBranch[] Branches;
 
 
-    [HideIf("NodeType", DialogueNodeType.Choice)]
     public GameEventType EventToFire;
 }

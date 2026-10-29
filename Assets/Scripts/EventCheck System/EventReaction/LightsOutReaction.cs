@@ -3,12 +3,13 @@ using UnityEngine;
 
 public class LightsOutReaction : EventReaction
 {
-    [SerializeField] private GameObject lights;
+    [SerializeField] private Lamp lamp;
+
     protected override void Execute(Action finished)
     {
-        if (lights == null) return;
+        if (lamp == null) return;
         
-        lights.SetActive(false);
+        lamp.TurnOff();
 
         finished?.Invoke();
     }

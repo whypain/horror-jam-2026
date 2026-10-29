@@ -15,8 +15,8 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: C'mon man, think of it as helping out a guy like me. You know how
-      boring and inefficient these kind of cases are.
+  - ChoiceText: Come on, work with me here. You know how annoying all this useless
+      paperwork gets. Just think of it as doing me a favor so I can get my job done.
     EventToFire: 0
   Branches:
   - Conditions:

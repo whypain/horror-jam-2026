@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 001_choice_01_02
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: I-I don't know what you're talking about.
+  DialogueText: No, no... I don't know what you're talking about.
   NodeType: 2
   Choices: []
   Branches:

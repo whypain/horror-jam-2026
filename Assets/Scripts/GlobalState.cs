@@ -7,6 +7,7 @@ public static class GlobalState
     public static int WrongChoiceCount { get; private set; } = 0;
     public static int MaxWrongChoices = 2;
     public static bool IsResetting;
+    public static bool LightsOn;
 
     public static bool HasExceededMaxWrongChoices()
     {

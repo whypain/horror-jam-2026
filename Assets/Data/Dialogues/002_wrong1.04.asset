@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 002_wrong1.04
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: (Sigh) Who could've guessed I'm the only one who can see it.
+  DialogueText: '"Well, no shit, who else would see that <b><i>thing</b></i>?"'
   NodeType: 3
   Choices: []
   Branches:

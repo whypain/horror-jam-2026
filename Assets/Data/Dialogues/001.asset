@@ -15,11 +15,12 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: Whats that thing behind you?
+  - ChoiceText: Hey, what the hell is that thing behind you?
     EventToFire: 2
-  - ChoiceText: You killed Emily, just confess already.
+  - ChoiceText: You killed Emily, didn't you? Just confess already so we can wrap
+      this up.
     EventToFire: 2
-  - ChoiceText: Hello, Adam
+  - ChoiceText: Hello, Adam.
     EventToFire: 1
   Branches:
   - Conditions:

@@ -16,4 +16,4 @@ MonoBehaviour:
   NodeType: 0
   Choices: []
   Branches: []
-  EventToFire: 6
+  EventToFire: 5

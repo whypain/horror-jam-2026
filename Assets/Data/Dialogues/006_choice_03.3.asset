@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 006_choice_03.3
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: I don't know why you're asking about my shoes. They're just sports
-    shoes.
+  DialogueText: ...I don't know why you're asking about my shoes. They're just sneakers.
   NodeType: 2
   Choices: []
   Branches:

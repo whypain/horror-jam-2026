@@ -3,8 +3,9 @@ public enum GameEventType
     None,
     RightChoice,
     WrongChoice,
+    LightsBlink,
     LightsOut,
-    DialogueBoxStyleChange,
-    SuspectEyesRed,
-    LoopRestart
+    LightsOn,
+    LoopRestart,
+    End,
 }

@@ -15,7 +15,7 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: Alright, let's try this again.
+  - ChoiceText: Alright, let's start over.
     EventToFire: 0
   Branches:
   - Conditions:

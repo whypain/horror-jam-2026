@@ -32,7 +32,6 @@ public class ResetSystem : EventReaction
 
     protected override async void Execute(Action finished)
     {
-        await Adam.Instance.GameOverSequence();
         await ResetAll();
         finished?.Invoke();
     }

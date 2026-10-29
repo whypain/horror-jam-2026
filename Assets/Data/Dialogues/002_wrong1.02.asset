@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 002_wrong1.02
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: He'd have prepared lies for the place and time of the incident so
-    it's useless to ask him now..
+  DialogueText: '"He''d have prepared lies for the place and time of the incident
+    so it''s useless to ask him now.."'
   NodeType: 3
   Choices: []
   Branches:

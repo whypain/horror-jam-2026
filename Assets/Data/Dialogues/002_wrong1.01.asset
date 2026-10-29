@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 002_wrong1.01
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: Of course... what kind of thief ever admits to thievery?
+  DialogueText: '"Of course... no thief ever admits to stealing, unless they''re
+    a content creator."'
   NodeType: 3
   Choices: []
   Branches:

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 006_choice_01_02.1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: I SAID.. <b>I. DON'T. KNOW!!</b>
+  DialogueText: I told you, I don't know!!!!!!
   NodeType: 2
   Choices: []
   Branches:

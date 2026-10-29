@@ -7,7 +7,6 @@ public class Adam : MonoBehaviour, IResetable
     public static Adam Instance { get; private set; }
 
     [SerializeField] private Animator animator;
-    [SerializeField] private float resetDelay = 5f;
 
     private void Awake()
     {
@@ -45,14 +44,6 @@ public class Adam : MonoBehaviour, IResetable
         {
             animator.SetTrigger("gameOver");
         }
-    }
-
-    public async UniTask GameOverSequence()
-    {
-        // animator.SetTrigger("gameOver");
-        // animator.SetBool("isStressed", false);
-
-        // await UniTask.Delay(TimeSpan.FromSeconds(resetDelay));
     }
 
     public void Reset()

@@ -15,7 +15,7 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: Ok, relax.
+  - ChoiceText: OK, alright, calm down.
     EventToFire: 0
   Branches:
   - Conditions:

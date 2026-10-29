@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 002_wrong1.03
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: It'd have been so much easier if everyone else can see that.. <b><i>thing</b></i>.
+  DialogueText: '"Surprisingly enough, nobody thought to ask about what he brought
+    back with him."'
   NodeType: 3
   Choices: []
   Branches:

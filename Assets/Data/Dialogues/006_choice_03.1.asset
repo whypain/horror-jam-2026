@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca94d9ef7e7b0c54faf0bcebd6b42707, type: 3}
   m_Name: 006_choice_03.1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
-  DialogueText: I just washed my sports shoes. I got mud on them recently.
+  DialogueText: My shoes were sent to be washed. They got a little dirty, so I washed
+    them.
   NodeType: 2
   Choices: []
   Branches:
