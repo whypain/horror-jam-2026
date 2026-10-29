@@ -2,7 +2,7 @@ using System;
 using NaughtyAttributes;
 using UnityEngine;
 
-public class DialogueSystem : MonoBehaviour
+public class DialogueSystem : MonoBehaviour, IResetable
 {
     public static DialogueSystem Instance { get; private set; }
     public static event Action<DialogueNode> OnDialogueNodeChanged;
@@ -130,5 +130,14 @@ public class DialogueSystem : MonoBehaviour
         if (context.CurrentNode.NodeType == DialogueNodeType.Choice) return;
 
         AdvanceDialogue();
+    }
+
+    public void Reset()
+    {
+        context.CurrentNode = null;
+        context.SelectedChoiceIndex = -1;
+        IsPlaying = false;
+
+        StartDialogue();
     }
 }
