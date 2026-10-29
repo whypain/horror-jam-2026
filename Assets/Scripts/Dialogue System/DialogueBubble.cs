@@ -46,7 +46,6 @@ public class DialogueBubble : MonoBehaviour
     private void Show()
     {
         bubbleRoot.SetActive(true);
-        Debug.Log("Show " + gameObject.name);
 
         canSkipTime = Time.unscaledTime + delayBeforeSkip;
 
@@ -56,14 +55,12 @@ public class DialogueBubble : MonoBehaviour
 
     private void Hide()
     {
-        Debug.Log("Hide " + gameObject.name);
         if (typingRoutine != null) StopCoroutine(typingRoutine);
         bubbleRoot.SetActive(false);
     }
 
     private IEnumerator TypeLine(string line)
     {
-        Debug.Log("Start typing");
         isTyping = true;
         // continueIcon.gameObject.SetActive(false);
 

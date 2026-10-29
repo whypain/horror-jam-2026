@@ -46,12 +46,13 @@ public class DialogueSystem : MonoBehaviour, IResetable
         IsPlaying = true;
         context.CurrentNode = node;
         OnDialogueNodeChanged?.Invoke(context.CurrentNode);
+        EventManager.Instance?.Notify(node.EventToFire);
     }
 
     public void OnChoiceSelected(DialogueChoice choice)
     {
         if (choice == null) return;
-        if (context.CurrentNode.NodeType != DialogueNodeType.Choice) return;
+        if (context.CurrentNode == null || context.CurrentNode.NodeType != DialogueNodeType.Choice) return;
 
         context.SelectedChoiceIndex = Array.IndexOf(context.CurrentNode.Choices, choice);
 
