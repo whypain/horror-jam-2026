@@ -15,5 +15,7 @@ MonoBehaviour:
   DialogueText: Nowhere. I stayed in my room.
   NodeType: 2
   Choices: []
-  Branches: []
+  Branches:
+  - Conditions: []
+    Node: {fileID: 11400000, guid: bdb6a3a9371535145a6dbd23a0ccacfd, type: 2}
   EventToFire: 0

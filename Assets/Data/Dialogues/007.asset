@@ -20,8 +20,10 @@ MonoBehaviour:
   Branches:
   - Conditions:
     - {fileID: 11400000, guid: 3cbc630bd5343ed41bb11ee993157e71, type: 2}
+    - {fileID: 11400000, guid: b3e13af3fb132ae4285d4c21957400e3, type: 2}
     Node: {fileID: 11400000, guid: 5c8358e6caff9dc40920ef5e8058d568, type: 2}
   - Conditions:
     - {fileID: 11400000, guid: 2c578f46730bccf468fb932868fbbfec, type: 2}
+    - {fileID: 11400000, guid: b3e13af3fb132ae4285d4c21957400e3, type: 2}
     Node: {fileID: 11400000, guid: d32848f1a7962df4b8c38d3f03da1cd8, type: 2}
   EventToFire: 3

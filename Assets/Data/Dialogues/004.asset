@@ -15,8 +15,8 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: Come on, work with me here. You know how annoying all this useless
-      paperwork gets. Just think of it as doing me a favor so I can get my job done.
+  - ChoiceText: Come on, work with me here. Just think of it as doing me a favor
+      so I can get my job done.
     EventToFire: 0
   Branches:
   - Conditions:

@@ -16,5 +16,7 @@ MonoBehaviour:
     three years, because I had something far bigger to tell him tonight.
   NodeType: 1
   Choices: []
-  Branches: []
+  Branches:
+  - Conditions: []
+    Node: {fileID: 11400000, guid: 97b06a10014984f48a6ead8c200e498c, type: 2}
   EventToFire: 4

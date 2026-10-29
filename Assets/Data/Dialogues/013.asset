@@ -31,4 +31,4 @@ MonoBehaviour:
   - Conditions:
     - {fileID: 11400000, guid: e05c0a43a94f60d4086997e82b1c9e9e, type: 2}
     Node: {fileID: 11400000, guid: 34c1ac283d4c2f246b2e7edfd5266d45, type: 2}
-  EventToFire: 0
+  EventToFire: 5

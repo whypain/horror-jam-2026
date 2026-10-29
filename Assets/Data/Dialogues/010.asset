@@ -15,5 +15,7 @@ MonoBehaviour:
   DialogueText: '"There''s three of us now"'
   NodeType: 1
   Choices: []
-  Branches: []
+  Branches:
+  - Conditions: []
+    Node: {fileID: 11400000, guid: f52a84017f6412b42a3cc233139a86a3, type: 2}
   EventToFire: 0

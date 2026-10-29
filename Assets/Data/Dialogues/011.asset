@@ -26,5 +26,5 @@ MonoBehaviour:
     Node: {fileID: 11400000, guid: 8868c683fcc28db448cd531cb117c965, type: 2}
   - Conditions:
     - {fileID: 11400000, guid: 05add5957ff0e9842895de0c981d15b5, type: 2}
-    Node: {fileID: 0}
-  EventToFire: 0
+    Node: {fileID: 11400000, guid: 35bfbafb0afb6cd44a7ba3b0d150e2f4, type: 2}
+  EventToFire: 5
