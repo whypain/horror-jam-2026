@@ -23,6 +23,14 @@ public class LoopAnimation : MonoBehaviour
         set => loopMaterial.SetVector("_Offset", value);
     }
 
+    private void Start()
+    {
+        if (loopMaterial == null)
+            return;
+
+        Reset();
+    }
+
     private void Update()
     {
         if (loopMaterial == null)
@@ -43,8 +51,8 @@ public class LoopAnimation : MonoBehaviour
 
     public void Reset()
     {
-        tilingFactor = 1f;
-        offset = Vector2.zero;
+        TilingFactor = 1f;
+        Offset = Vector2.zero;
     }
 
     private void OnApplicationQuit()

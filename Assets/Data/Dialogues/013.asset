@@ -18,7 +18,7 @@ MonoBehaviour:
   - ChoiceText: Did you force her to get an abortion?
     EventToFire: 2
   - ChoiceText: How long have you two be together?
-    EventToFire: 2
+    EventToFire: 0
   - ChoiceText: When are the results for the scholarship you applied for being announced?
     EventToFire: 1
   Branches:

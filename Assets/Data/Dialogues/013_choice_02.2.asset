@@ -16,7 +16,7 @@ MonoBehaviour:
   NodeType: 4
   Choices:
   - ChoiceText: I didn't even ask whether she was your girlfriend or just a friend.
-    EventToFire: 0
+    EventToFire: 2
   Branches:
   - Conditions:
     - {fileID: 11400000, guid: b3e13af3fb132ae4285d4c21957400e3, type: 2}

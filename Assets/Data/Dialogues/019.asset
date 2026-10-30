@@ -15,8 +15,8 @@ MonoBehaviour:
   DialogueText: 
   NodeType: 4
   Choices:
-  - ChoiceText: "Whether life is a curse or a blessing, I cannot say. But a life
-      taken against one's will\u2014that is undeniably a curse."
+  - ChoiceText: Whether life is a curse or a blessing, I cannot say. But a life taken
+      against one's will, that is undeniably a curse.
     EventToFire: 0
   Branches:
   - Conditions:
