@@ -1,5 +1,6 @@
 using UnityEngine;
 
+
 public class Adam : MonoBehaviour, IResetable
 {
     public static Adam Instance { get; private set; }

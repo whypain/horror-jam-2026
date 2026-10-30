@@ -9,11 +9,21 @@ public class ResetSystem : EventReaction
     [SerializeField] private Image blackFade;
     [SerializeField] private Animator loopAnimator;
     [SerializeField] private float animDuration;
+    [SerializeField] private float jumpScareDelay = 1f;
+    [SerializeField] private float jumpScareDuration = 1f;
+
     [SerializeField] private SoundConfig loopSound;
 
     private async UniTask ResetAll()
     {
         Debug.Log($"<color=red>Resetting all resetable objects...</color>");
+
+        if (GlobalState.IsGameOver)
+        {
+            await UniTask.Delay(TimeSpan.FromSeconds(jumpScareDelay));
+            Demon.Instance.JumpScare();
+            await UniTask.Delay(TimeSpan.FromSeconds(jumpScareDuration));
+        }
 
         loopAnimator.SetTrigger("loop");
         SoundManager.Instance.PlaySoundFromPool(loopSound);

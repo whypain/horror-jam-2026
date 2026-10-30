@@ -8,6 +8,7 @@ public static class GlobalState
     public static int MaxWrongChoices = 2;
     public static bool IsResetting;
     public static bool LightsOn = true;
+    public static bool IsGameOver => WrongChoiceCount >= MaxWrongChoices;
 
     public static bool HasExceededMaxWrongChoices()
     {
