@@ -8,4 +8,5 @@ public enum GameEventType
     LightsOn,
     LoopRestart,
     End,
+    AdamStutter,
 }

@@ -30,6 +30,11 @@ public class Adam : MonoBehaviour, IResetable
         GlobalState.OnWrongChoiceCountChanged -= UpdateAnim;
     }
 
+    public void Stutter()
+    {
+        animator.SetBool("isStuttering", true);
+    }
+
     private void UpdateAnim(int count)
     {
         if (count == 1)
@@ -49,6 +54,7 @@ public class Adam : MonoBehaviour, IResetable
     public void Reset()
     {
         animator.SetBool("isStressed", false);
+        animator.SetBool("isStuttering", false);
         animator.SetTrigger("reset");
     }
 }
