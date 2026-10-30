@@ -2820,6 +2820,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5380463592385368590, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
+      propertyPath: m_fontSizeMax
+      value: 0.4
+      objectReference: {fileID: 0}
     - target: {fileID: 6450550346180306443, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -2923,7 +2927,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!114 &1106089237 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8080305819670523165, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
+  m_CorrespondingSourceObject: {fileID: 5485318733845007741, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
   m_PrefabInstance: {fileID: 1106089234}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
@@ -3371,17 +3375,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1410355301}
   m_CullTransparentMesh: 1
---- !u!114 &1440955358 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8080305819670523165, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
-  m_PrefabInstance: {fileID: 3079269422923035055}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
 --- !u!1 &1505563600
 GameObject:
   m_ObjectHideFlags: 0
@@ -3443,6 +3436,17 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+--- !u!114 &1513028436 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5485318733845007741, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
+  m_PrefabInstance: {fileID: 3079269422923035055}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
 --- !u!1 &1535133193
 GameObject:
   m_ObjectHideFlags: 0
@@ -4428,7 +4432,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueChoiceUI
   choiceRoot: {fileID: 852548269}
-  choiceButton: {fileID: 1440955358}
+  choiceButton: {fileID: 1513028436}
   index: 0
   choiceText: {fileID: 1711789017}
   clickSound: {fileID: 11400000, guid: d94751d22957bfb4d9321ba366d5dde9, type: 2}
@@ -4896,6 +4900,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5380463592385368590, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
+      propertyPath: m_fontSizeMax
+      value: 0.4
+      objectReference: {fileID: 0}
     - target: {fileID: 6450550346180306443, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -4958,7 +4966,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6450550346180306443, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 9.58255
+      value: 12.00935
       objectReference: {fileID: 0}
     - target: {fileID: 6450550346180306443, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -4999,7 +5007,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!114 &2139194425 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8080305819670523165, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
+  m_CorrespondingSourceObject: {fileID: 5485318733845007741, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
   m_PrefabInstance: {fileID: 2139194422}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
@@ -5024,10 +5032,6 @@ PrefabInstance:
     - target: {fileID: 3082551797803538901, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
       propertyPath: m_Name
       value: Choice
-      objectReference: {fileID: 0}
-    - target: {fileID: 3082551797803538901, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6450550346180306443, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
       propertyPath: m_Pivot.x
@@ -5091,7 +5095,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6450550346180306443, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 4.7289495
+      value: 7.1557503
       objectReference: {fileID: 0}
     - target: {fileID: 6450550346180306443, guid: 7ea53dee62174c64fbf3930327357b58, type: 3}
       propertyPath: m_AnchoredPosition.y
